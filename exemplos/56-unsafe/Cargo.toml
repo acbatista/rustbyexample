@@ -1,0 +1,4 @@
+[package]
+name = "56-unsafe"
+version = "0.1.0"
+edition = "2021"

@@ -1,0 +1,4 @@
+[package]
+name = "37-propagacao-erro"
+version = "0.1.0"
+edition = "2021"

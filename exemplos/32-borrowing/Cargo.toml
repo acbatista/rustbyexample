@@ -1,0 +1,4 @@
+[package]
+name = "32-borrowing"
+version = "0.1.0"
+edition = "2021"

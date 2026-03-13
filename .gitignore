@@ -1,0 +1,21 @@
+# Rust / Cargo
+target/
+Cargo.lock
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Arquivos temporários
+*.tmp
+*.bak
+/tmp/
+
+# Arquivo Claude
+.claude/
+CLAUDE.md
