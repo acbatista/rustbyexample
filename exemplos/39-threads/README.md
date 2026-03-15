@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 39 - Threads
 
 Rust oferece suporte a threads do sistema operacional por meio de `std::thread`. O sistema de ownership garante em tempo de compilação que dados compartilhados sejam acessados de forma segura: para usar uma variável em uma nova thread, é necessário transferir sua propriedade com uma `move` closure. O `JoinHandle` retornado por `spawn` permite aguardar o término da thread com `.join()`.

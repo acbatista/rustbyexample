@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 40 - Message Passing
 
 Message passing (passagem de mensagens) é um padrão de concorrência onde threads se comunicam enviando dados por canais em vez de compartilhar memória diretamente. Rust fornece `std::sync::mpsc` (multiple producer, single consumer) para isso. O transmissor (`tx`) envia valores e o receptor (`rx`) os recebe. Quando todos os transmissores são descartados, o canal é fechado e o receptor detecta o fim automaticamente.

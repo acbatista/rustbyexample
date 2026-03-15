@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 20 - Retorno de Valores
 
 Rust oferece duas formas de retornar valores de uma função: o retorno implícito (última expressão sem ponto-e-vírgula) e o retorno explícito com a palavra-chave `return`. Além de tipos primitivos, funções podem retornar tuplas para múltiplos valores, ou `Option<T>` para indicar que o resultado pode não existir, tornando a ausência de valor explícita e obrigando o chamador a tratá-la.

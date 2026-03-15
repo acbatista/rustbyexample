@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 15 - Vetores
 
 Vetores (`Vec<T>`) são arrays dinâmicos que crescem e encolhem em tempo de execução, armazenando seus elementos no heap. São a coleção sequencial mais utilizada em Rust. O acesso por índice com `[]` é rápido, mas causa `panic` se o índice estiver fora dos limites; o método `.get()` é a alternativa segura pois retorna `Option<&T>`.

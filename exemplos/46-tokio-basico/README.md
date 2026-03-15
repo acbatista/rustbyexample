@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 46 - Tokio Básico
 
 Tokio é o runtime assíncrono mais utilizado no ecossistema Rust. Ele fornece um executor de futures, utilitários de temporização, I/O assíncrono de arquivos e rede, e a capacidade de lançar tasks concorrentes com `tokio::spawn`. Tasks do Tokio são como threads leves — o runtime as agenda e executa em um pool de threads OS, possibilitando grande concorrência com baixo custo.

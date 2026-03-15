@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 27 - Pattern Matching
 
 Pattern matching em Rust vai muito além do `match` básico. Padrões podem ser usados para desestruturar tuplas, structs e enums, combinar múltiplos padrões com `|`, aplicar condições adicionais com guards (`if`), e extrair valores de forma concisa com `if let`. O compilador verifica a exaustividade dos padrões, garantindo que nenhum caso seja silenciosamente ignorado.

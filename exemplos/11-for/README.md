@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 11 - For
 
 O laço `for` em Rust itera sobre qualquer valor que implemente o trait `Iterator`. Isso inclui intervalos numéricos criados com `..` e `..=`, arrays, vetores e muitas outras coleções. A sintaxe é concisa e segura: o compilador garante que o acesso seja sempre válido, eliminando erros de índice fora dos limites que são comuns em laços tradicionais com índice manual.

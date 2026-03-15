@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 13 - Arrays
 
 Arrays em Rust são coleções de tamanho fixo e tipo homogêneo, alocadas na pilha (stack). O tamanho faz parte do tipo: `[i32; 5]` e `[i32; 10]` são tipos distintos e incompatíveis. Por serem armazenados na stack e implementarem o trait `Copy`, arrays de tipos copiáveis são copiados automaticamente por atribuição, sem necessidade de `.clone()`.

@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 44 - Async / Await
 
 `async`/`await` é a sintaxe de Rust para programação assíncrona. Uma função marcada com `async` retorna um `Future` — um valor que representa uma computação a ser executada. O operador `.await` suspende a função atual até que o `Future` complete, sem bloquear a thread. Para executar código assíncrono, é necessário um **runtime** como o Tokio, que agenda e executa os futures de forma concorrente.

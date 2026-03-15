@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 25 - Métodos
 
 Métodos são funções associadas a um tipo, definidas dentro de um bloco `impl`. O primeiro parâmetro de um método de instância é sempre `self` (ou uma referência a ele): `&self` para leitura, `&mut self` para modificação, e `self` para consumir a instância. Funções dentro de `impl` que não recebem `self` são chamadas de **funções associadas** e são invocadas com `::` — o construtor convencional `novo` é o exemplo mais comum.

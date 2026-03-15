@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 21 - Funções Genéricas
 
 Funções genéricas permitem escrever código que funciona com múltiplos tipos sem duplicação. Em Rust, os parâmetros de tipo são declarados entre `<>` após o nome da função e podem ter restrições (bounds) de trait que definem quais operações são permitidas sobre eles. O compilador gera versões especializadas para cada tipo utilizado (monomorfização), sem custo de performance em runtime.

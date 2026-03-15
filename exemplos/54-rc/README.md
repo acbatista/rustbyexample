@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 54 - Rc
 
 `Rc<T>` (Reference Counting) permite que um mesmo valor tenha **múltiplos donos** dentro de uma única thread. Cada `Rc::clone` incrementa um contador de referências, e cada vez que um clone sai de escopo o contador é decrementado; quando chega a zero, o valor é liberado. `Rc<T>` é ideal para estruturas de dados como grafos e árvores onde um nó pode ser referenciado por múltiplos pais. Para uso entre threads, use `Arc<T>`.

@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 33 - Referências
 
 Slices são um tipo especial de referência que apontam para uma sequência contígua de elementos em memória sem possuí-la. String slices (`&str`) referenciam parte de uma `String` ou de um literal, enquanto array slices (`&[T]`) referenciam parte de um array ou vetor. O uso de `&str` em vez de `&String` em parâmetros de função é o padrão idiomático em Rust, pois aceita tanto `String` quanto literais de string.

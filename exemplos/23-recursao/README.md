@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 23 - Recursão
 
 Recursão é a técnica de uma função chamar a si mesma para resolver um problema dividindo-o em casos menores. Toda função recursiva precisa de um **caso base** (condição de parada) e um **caso recursivo**. Em Rust, recursão funciona normalmente, mas é importante estar ciente de que Rust não otimiza automaticamente recursão de cauda (tail call optimization), de modo que recursões muito profundas podem causar estouro de pilha.

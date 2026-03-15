@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 36 - Result
 
 `Result<T, E>` é o tipo de Rust para operações que podem falhar com um erro recuperável. É um enum com duas variantes: `Ok(T)` para sucesso com valor, e `Err(E)` para falha com informação do erro. É a base do tratamento de erros idiomático em Rust — alternativa ao uso de exceções de outras linguagens. O compilador força o tratamento explícito do caso de erro, tornando o código mais robusto.

@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 02 - Comentários
 
 Comentários são anotações no código-fonte que o compilador ignora completamente. Em Rust existem quatro formas de comentar: comentários de linha (`//`), comentários de bloco (`/* */`), doc comments de item (`///`) e doc comments de módulo (`//!`). Os doc comments são especialmente importantes porque são processados pelo `cargo doc` para gerar documentação HTML automaticamente.

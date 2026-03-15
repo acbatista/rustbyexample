@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 31 - Ownership
 
 Ownership (propriedade) é o mecanismo central que torna Rust seguro sem coletor de lixo. As três regras fundamentais são: (1) cada valor tem exatamente um dono; (2) quando o dono sai de escopo, o valor é liberado; (3) ao atribuir um valor de heap a outra variável, a propriedade é **movida** — a variável original se torna inválida. Tipos que implementam o trait `Copy` (como inteiros) são copiados em vez de movidos.

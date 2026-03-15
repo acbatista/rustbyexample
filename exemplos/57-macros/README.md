@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 57 - Macros
 
 Macros em Rust são ferramentas de metaprogramação que geram código em tempo de compilação. As macros declarativas (`macro_rules!`) definem padrões de transformação sintática — semelhante a casamento de padrões sobre tokens de código. Elas permitem criar DSLs, eliminar código repetitivo e implementar funcionalidades que funções comuns não conseguem (como número variável de argumentos). Macros procedurais (`#[derive]`, `#[tokio::main]`) são ainda mais poderosas, mas requerem uma crate separada.

@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 24 - Structs
 
 Structs são tipos de dados personalizados que agrupam campos relacionados sob um único nome. Rust oferece três formas de struct: structs com campos nomeados (a forma mais comum), tuple structs (campos acessados por posição numérica) e unit structs (sem campos, usadas como marcadores ou para implementar traits). Para criar uma instância baseada em outra com apenas alguns campos alterados, existe a sintaxe de atualização `..`.

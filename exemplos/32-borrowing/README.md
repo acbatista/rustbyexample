@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 32 - Borrowing
 
 Borrowing (empréstimo) permite usar um valor sem tomar sua propriedade, por meio de referências. O compilador aplica duas regras em tempo de compilação: (1) pode haver qualquer número de referências imutáveis simultâneas (`&T`); (2) pode haver no máximo uma referência mutável (`&mut T`) por vez, e nenhuma imutável ao mesmo tempo. Essas regras eliminam data races em tempo de compilação.

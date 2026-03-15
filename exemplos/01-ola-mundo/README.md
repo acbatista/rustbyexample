@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 01 - Olá Mundo
 
 O programa "Olá Mundo" é o ponto de partida tradicional em qualquer linguagem de programação. Em Rust, todo programa começa pela função `main`, que é o ponto de entrada obrigatório. A impressão de texto na tela é feita com a macro `println!`, que formata e exibe uma linha no terminal seguida de uma quebra de linha.

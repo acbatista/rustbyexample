@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 38 - Panic
 
 `panic!` representa erros **irrecuperáveis** em Rust — situações que indicam um bug no programa, não uma condição de erro esperada. Quando ocorre um panic, o programa imprime uma mensagem de erro, desfaz a pilha (stack unwinding) e termina. Para verificar invariantes em testes e asserções, usa-se `assert!` e `assert_eq!`. Em situações raras, panics podem ser capturados com `std::panic::catch_unwind`.

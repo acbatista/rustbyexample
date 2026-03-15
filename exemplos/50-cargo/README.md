@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 50 - Cargo
 
 Cargo é o gerenciador de pacotes e sistema de build oficial do Rust. Ele automatiza a compilação, o gerenciamento de dependências, a execução de testes, a formatação do código, a análise estática (linting) e a publicação de pacotes. O arquivo `Cargo.toml` declara metadados e dependências, enquanto `Cargo.lock` garante builds reproduzíveis ao fixar as versões exatas usadas.

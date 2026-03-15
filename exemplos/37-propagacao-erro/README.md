@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 37 - Propagação de Erro
 
 O operador `?` é o mecanismo idiomático de Rust para propagar erros. Quando usado em uma expressão que retorna `Result` (ou `Option`), ele extrai o valor de `Ok` automaticamente ou retorna `Err` imediatamente para o chamador. Para funções que podem produzir múltiplos tipos de erro, define-se um enum de erros personalizado com implementações de `From` para cada tipo, permitindo que o `?` converta erros automaticamente.

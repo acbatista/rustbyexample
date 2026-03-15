@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 51 - Generics Avançado
 
 Generics avançados em Rust incluem structs e implementações com múltiplos parâmetros de tipo, implementações condicionais (métodos disponíveis apenas quando o tipo satisfaz certos bounds) e tipos phantom. `PhantomData<T>` permite que uma struct "carregue" informação de tipo em tempo de compilação sem armazenar nenhum dado em runtime — útil para garantir type safety em abstrações de unidades de medida, estados de máquina e outras invariantes.

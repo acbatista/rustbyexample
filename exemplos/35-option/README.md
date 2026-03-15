@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 35 - Option
 
 `Option<T>` é o tipo de Rust para representar a possibilidade de ausência de valor, substituindo o conceito de `null` de outras linguagens de forma segura. É um enum com duas variantes: `Some(T)` quando há um valor, e `None` quando não há. O compilador obriga o programador a tratar ambos os casos, eliminando erros de referência nula em tempo de compilação. O operador `?` propaga `None` automaticamente em funções que retornam `Option`.

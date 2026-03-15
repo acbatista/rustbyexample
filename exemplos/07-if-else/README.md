@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 07 - If / Else
 
 O `if`/`else` é a estrutura de controle de fluxo condicional mais básica em Rust. Uma característica importante é que a condição deve ser estritamente do tipo `bool` — Rust não realiza conversões implícitas de outros tipos, como inteiros, para booleano. Além disso, em Rust o `if` é uma **expressão**, o que significa que pode retornar um valor e ser usado diretamente no lado direito de uma atribuição.

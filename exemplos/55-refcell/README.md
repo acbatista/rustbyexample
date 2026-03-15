@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 55 - RefCell
 
 `RefCell<T>` implementa o padrão de **mutabilidade interior**: permite obter referências mutáveis a dados mesmo através de uma referência imutável ao `RefCell`. A diferença crucial é que as regras de borrowing são verificadas em **runtime** (não em compile time), causando `panic` se violadas. O padrão `Rc<RefCell<T>>` combina múltiplos donos com mutabilidade, sendo muito usado em estruturas de dados em grafos e simulações.

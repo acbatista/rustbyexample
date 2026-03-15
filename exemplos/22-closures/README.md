@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 22 - Closures
 
 Closures são funções anônimas que podem ser armazenadas em variáveis, passadas como argumentos e, diferentemente de funções normais, **capturar variáveis do ambiente em que foram criadas**. Em Rust, closures implementam um dos três traits: `Fn` (captura por referência), `FnMut` (captura por referência mutável) ou `FnOnce` (captura por valor, consumindo a variável). Elas são amplamente usadas com iteradores como `.map()` e `.filter()`.

@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 42 - Mutex
 
 `Mutex<T>` (mutual exclusion) garante que apenas uma thread por vez acesse os dados protegidos. Para ler ou modificar o valor, a thread deve adquirir o lock com `.lock()`, que bloqueia até que o lock seja liberado. O lock é liberado automaticamente quando o `MutexGuard` sai de escopo — sem necessidade de chamada explícita. Para compartilhar um `Mutex` entre múltiplas threads, combina-se com `Arc<T>`.

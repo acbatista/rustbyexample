@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 41 - Channels
 
 Os canais `mpsc` do Rust suportam **múltiplos produtores** para um único consumidor. Para isso, o `Sender` pode ser clonado com `.clone()`, criando transmissores independentes que podem ser movidos para threads diferentes. Todos os clones compartilham o mesmo canal interno — a thread receptora recebe mensagens de todos os produtores de forma intercalada. O `recv_timeout` evita bloqueio indefinido.

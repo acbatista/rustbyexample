@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 43 - Arc
 
 `Arc<T>` (Atomic Reference Counting) é o equivalente thread-safe de `Rc<T>`. Ele permite que múltiplas threads compartilhem ownership de um mesmo dado imutável. A contagem de referências é incrementada e decrementada atomicamente, garantindo segurança sem locks. Quando a última referência sai de escopo, o valor é liberado. Para dados mutáveis compartilhados entre threads, combina-se `Arc<Mutex<T>>`.

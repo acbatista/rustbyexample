@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 04 - Tipos de Dados
 
 Rust é uma linguagem de tipagem estática e forte: todo valor tem um tipo conhecido em tempo de compilação. Os tipos primitivos incluem inteiros com e sem sinal em diversas larguras, números de ponto flutuante, booleanos e o tipo `char`, que representa um caractere Unicode de 4 bytes (e portanto pode armazenar emojis e outros símbolos fora do ASCII).

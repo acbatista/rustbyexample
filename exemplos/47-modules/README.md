@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 47 - Modules
 
 Módulos organizam o código em namespaces hierárquicos, controlam a visibilidade de itens e evitam conflitos de nomes. Por padrão, todos os itens (funções, structs, enums) são **privados** ao módulo. A palavra-chave `pub` os torna públicos. Módulos podem ser declarados inline com `mod { }` ou em arquivos separados. A diretiva `use` importa itens para o escopo atual, e aliases podem ser criados com `as`.

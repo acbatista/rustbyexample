@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 18 - Funções
 
 Funções são blocos reutilizáveis de código definidos com a palavra-chave `fn`. Em Rust, o tipo de todos os parâmetros e do valor de retorno deve ser declarado explicitamente — não há inferência de tipo em assinaturas de função. Uma característica marcante é o **retorno implícito**: a última expressão de uma função (sem ponto-e-vírgula) é automaticamente seu valor de retorno.

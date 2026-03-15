@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 19 - Parâmetros
 
 A forma como valores são passados para funções em Rust está diretamente ligada ao sistema de ownership. Tipos simples que implementam `Copy` (como inteiros) são copiados automaticamente. Para tipos de heap como `String` e `Vec`, é necessário passar uma referência (`&`) para emprestar sem transferir a propriedade, ou uma referência mutável (`&mut`) quando a função precisa modificar o valor.

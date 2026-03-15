@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 10 - While
 
 O `while` é um laço que avalia uma condição antes de cada iteração e continua executando enquanto ela for verdadeira. Rust também oferece `while let`, que combina o laço com destruturação de padrões: o laço continua enquanto o padrão casar com sucesso, e para automaticamente quando o padrão não corresponder (por exemplo, quando uma pilha fica vazia).

@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 05 - Constantes
 
 Constantes em Rust são valores que nunca mudam e existem durante toda a execução do programa. Diferentemente de variáveis, o tipo de uma constante deve ser sempre anotado explicitamente e seu valor deve ser determinável em tempo de compilação. Existe também `static`, similar à `const`, mas com endereço de memória fixo e tempo de vida igual ao do programa.

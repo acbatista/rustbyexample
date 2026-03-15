@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 17 - HashMap
 
 `HashMap<K, V>` é uma coleção de pares chave-valor com tempo de acesso médio O(1). Ao contrário de alguns mapas ordenados, a ordem de iteração de um `HashMap` não é garantida. O método `.entry()` é um padrão idiomático poderoso que permite inserir um valor apenas se a chave ainda não existir, ou atualizá-lo condicionalmente, tudo em uma única operação atômica e eficiente.

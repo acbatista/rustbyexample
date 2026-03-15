@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 12 - Break e Continue
 
 `break` e `continue` permitem controlar o fluxo dentro de laços. O `continue` pula para a próxima iteração sem executar o restante do corpo, enquanto `break` interrompe o laço imediatamente. Um recurso exclusivo de Rust são os **labels** (rótulos): em laços aninhados, é possível nomear o laço externo e usar `break 'label` ou `continue 'label` para agir diretamente sobre ele, sem precisar de flags auxiliares.

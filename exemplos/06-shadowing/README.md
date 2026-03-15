@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 06 - Shadowing
 
 Shadowing (sombreamento) é a capacidade de redeclarar uma variável com o mesmo nome dentro do mesmo escopo ou em um escopo interno, fazendo com que a nova declaração "esconda" a anterior. Diferentemente de `mut`, o shadowing cria uma variável completamente nova a cada `let`, permitindo inclusive mudar o tipo. Ao sair do escopo interno, a variável original volta a ser visível.

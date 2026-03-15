@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 52 - Smart Pointers
 
 Smart pointers são estruturas que se comportam como ponteiros mas possuem metadados e capacidades adicionais. Em Rust, eles implementam os traits `Deref` (para desreferenciação automática) e `Drop` (para limpeza automática ao sair do escopo). Implementar `Deref` permite que o compilador faça **deref coercion**: converter automaticamente `&MeuTipo` em `&T` quando necessário, integrando o tipo ao resto da linguagem de forma transparente.

@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 08 - Match
 
 O `match` é o mecanismo de correspondência de padrões (pattern matching) do Rust. Ele compara um valor contra uma série de padrões e executa o código do primeiro que casar. O compilador garante que todos os casos possíveis sejam cobertos (exaustividade), eliminando uma classe inteira de bugs. Assim como `if`, o `match` também é uma expressão e pode retornar valores.

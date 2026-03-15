@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 34 - Lifetimes
 
 Lifetimes (tempos de vida) são anotações que informam ao compilador por quanto tempo uma referência é válida, prevenindo referências pendentes (dangling pointers). Na maioria dos casos, o compilador infere os lifetimes automaticamente (elision rules). Anotações explícitas com `'a` são necessárias quando o compilador não consegue determinar sozinho qual referência de entrada determina o tempo de vida da referência de saída.

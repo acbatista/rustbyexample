@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # Rust por Exemplo
 
 **Rust por Exemplo** é um guia prático da linguagem Rust baseado em pequenos exemplos executáveis.

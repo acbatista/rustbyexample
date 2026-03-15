@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 28 - Traits
 
 Traits definem comportamento compartilhado entre tipos — são o equivalente de interfaces em outras linguagens. Um trait declara um conjunto de métodos que os tipos implementadores devem fornecer. Métodos podem ter implementações padrão, que os implementadores podem sobrescrever ou herdar. Traits permitem escrever funções polimórficas que aceitam qualquer tipo que implemente o comportamento exigido, usando a sintaxe `impl Trait`.

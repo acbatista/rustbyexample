@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 29 - Implementações
 
 Além de métodos próprios, é possível implementar traits da biblioteca padrão para tipos customizados, integrando-os ao ecossistema da linguagem. `Display` permite usar o tipo com `println!("{}", ...)`, enquanto o trait `Add` do módulo `std::ops` permite sobrecarregar o operador `+`. Isso torna os tipos customizados tão ergonômicos quanto os tipos primitivos.

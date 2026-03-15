@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 53 - Box
 
 `Box<T>` é o smart pointer mais simples: aloca um valor no heap e fornece um único dono. É indispensável em dois cenários: **tipos recursivos** (como listas encadeadas e árvores), cujo tamanho seria infinito sem indireção; e **trait objects** (`Box<dyn Trait>`), que permitem armazenar valores de tipos diferentes em uma mesma coleção através de polimorfismo dinâmico (despacho em runtime).

@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 26 - Enums
 
 Enums (enumerações) em Rust são muito mais poderosos do que em outras linguagens: cada variante pode carregar dados de tipos diferentes, funcionando como uma **union tipada e segura**. Isso os torna ideais para modelar dados que podem assumir formas distintas. O `match` é a ferramenta natural para trabalhar com enums, e o compilador garante que todos os casos sejam tratados.

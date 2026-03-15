@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 03 - Variáveis
 
 Em Rust, variáveis são imutáveis por padrão — uma escolha de design que favorece a segurança e a previsibilidade do código. Para tornar uma variável mutável é necessário usar a palavra-chave `mut` explicitamente. O compilador de Rust também possui inferência de tipos, dispensando anotações na maioria dos casos, embora seja possível anotar o tipo manualmente para maior clareza.

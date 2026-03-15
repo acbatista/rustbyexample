@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 14 - Tuplas
 
 Tuplas são coleções de tamanho fixo que podem agrupar valores de **tipos diferentes**. São úteis para retornar múltiplos valores de uma função sem precisar criar uma struct. Os elementos são acessados por índice numérico com notação de ponto (`.0`, `.1`, etc.) ou extraídos de uma vez por desestruturação. A tupla vazia `()` é chamada de "unit type" e representa a ausência de valor significativo.

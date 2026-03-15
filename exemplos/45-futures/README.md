@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 45 - Futures
 
 Um `Future` é a abstração fundamental da programação assíncrona em Rust. Representa uma computação que ainda não foi concluída. O runtime executa futures chamando o método `poll`: se a computação terminou, retorna `Poll::Ready(valor)`; caso contrário, retorna `Poll::Pending` e agenda um wake-up para tentar novamente. Normalmente não se implementa `Future` manualmente — a sintaxe `async/await` faz isso automaticamente.

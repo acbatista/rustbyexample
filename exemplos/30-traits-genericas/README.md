@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 30 - Traits Genéricas
 
 Traits genéricas combinam o poder dos generics com a flexibilidade dos traits. É possível exigir múltiplos bounds em um mesmo parâmetro de tipo usando `+`, e a cláusula `where` oferece uma sintaxe mais legível para casos com muitos bounds. Traits com **tipos associados** (`type Saida`) são uma alternativa aos parâmetros de tipo em traits, útil quando a relação entre o tipo implementador e o tipo de saída é unívoca.

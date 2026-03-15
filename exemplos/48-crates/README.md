@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 48 - Crates
 
 Uma **crate** é a menor unidade de compilação em Rust. Pode ser binária (contém `fn main()` e gera um executável) ou de biblioteca (sem `fn main()`, importada por outros projetos). O arquivo de entrada de uma crate binária é `src/main.rs`, e de uma biblioteca é `src/lib.rs`. O ecossistema de crates externas é gerenciado pelo Cargo e publicado em [crates.io](https://crates.io).

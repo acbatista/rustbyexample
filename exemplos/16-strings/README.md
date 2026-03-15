@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 16 - Strings
 
 Rust possui dois tipos principais de string: `&str` (string slice), que é uma referência imutável a dados de texto armazenados em algum lugar (geralmente no binário ou na stack), e `String`, que é uma string de propriedade exclusiva, mutável e alocada no heap. Compreender a diferença entre os dois é essencial, especialmente porque strings em Rust são sempre codificadas em UTF-8.

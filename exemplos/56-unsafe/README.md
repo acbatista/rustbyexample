@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 56 - Unsafe Rust
 
 O bloco `unsafe` em Rust habilita cinco capacidades que o compilador não pode verificar estaticamente: desreferenciar raw pointers, chamar funções `unsafe`, implementar traits `unsafe`, acessar ou modificar statics mutáveis, e acessar campos de unions. O `unsafe` não desativa as verificações normais do compilador — ele apenas concede permissão para essas cinco operações específicas. A boa prática é encapsular código `unsafe` em abstrações seguras.

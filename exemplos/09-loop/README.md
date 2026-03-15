@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 09 - Loop
 
 O `loop` cria um laço infinito que só termina quando um `break` é encontrado explicitamente. É a forma mais direta de repetição em Rust quando o número de iterações não é conhecido de antemão. Uma característica poderosa é que o `break` pode carregar um valor de retorno, transformando o `loop` em uma expressão que produz um resultado.

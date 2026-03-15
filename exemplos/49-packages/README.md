@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # 49 - Packages
 
 Um **package** (pacote) é um conjunto de uma ou mais crates gerenciado pelo Cargo, definido por um arquivo `Cargo.toml`. Um package pode conter no máximo uma crate de biblioteca (`src/lib.rs`) e quantas crates binárias quiser (`src/main.rs` e `src/bin/*.rs`). O package também pode conter testes de integração em `tests/` e exemplos em `examples/`.
